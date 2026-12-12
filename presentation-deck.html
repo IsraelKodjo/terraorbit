@@ -579,29 +579,29 @@
       <h1 class="hero-title">Feeding the Earth <span>from Orbit</span></h1>
       
       <p class="hero-tagline">
-        Bridging NASA Earth Observations to Field-Level Crop Rotations & Climate De-Risking for 500,000+ West African Smallholders.
+        An exploratory prototype that uses NASA POWER weather data to compare crop rotations in Togo.
       </p>
 
       <div class="hero-triad">
         <div class="card">
-          <div class="card-tag">🛰️ Satellite Fusion</div>
-          <div class="card-title">Downscaled to 30m</div>
-          <div class="card-desc">Coupling NASA SMAP microwave moisture and ECOSTRESS thermal heat with SRTM topography.</div>
+          <div class="card-tag">🛰️ NASA Data</div>
+          <div class="card-title">30 Days of Weather</div>
+          <div class="card-desc">20 years of NASA IMERG satellite rainfall drive the simulated seasons; missing values stay visible. Soil values come from the Open-Meteo model.</div>
         </div>
         <div class="card highlight">
-          <div class="card-tag">🌾 Biophysical Simulator</div>
+          <div class="card-tag">🌾 Rotation Simulator</div>
           <div class="card-title">3-Season "What-If"</div>
-          <div class="card-desc">FAO-33 yield deficit equations, +35 kg N/ha biological legume restoration, and dynamic market pricing.</div>
+          <div class="card-desc">FAO-33 water-yield response, an assumed +35 kg N/ha legume credit, and prices the user can edit.</div>
         </div>
         <div class="card">
           <div class="card-tag">📲 Last-Mile Inclusion</div>
-          <div class="card-title">0 Smartphone Barrier</div>
-          <div class="card-desc">Local indigenous language voice synthesis (Éwé, Kabyè, French) via 2G SMS and USSD menus.</div>
+          <div class="card-title">SMS/USSD Preview</div>
+          <div class="card-desc">On-screen mock-up of 2G messages. Nothing is sent yet; Éwé and Kabyè translations await validation.</div>
         </div>
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        Welcome evaluators. Terra-Orbit bridges NASA Earth observations directly to smallholder fields in Togo. We solve the fatal spatial mismatch between 36 km satellites and 1-hectare farms, unlocking climate resilience and bank credit.
+        Welcome evaluators. Terra-Orbit uses NASA POWER weather data to help compare crop rotations in Togo. It is an exploratory prototype: we will show what works today and what still needs field validation.
       </div>
     </section>
 
@@ -622,7 +622,7 @@
         <div class="slide-category">Sub-Saharan Agricultural Crisis</div>
         <h2 class="slide-title">The Vicious Cycle of <span>Erratic Rainfall</span></h2>
         <p class="slide-subtitle">
-          Smallholder farmers face unpredictable weather, severe soil degradation, and complete financial exclusion.
+          Smallholder farmers face unpredictable rains, tired soils, and limited access to credit.
         </p>
       </div>
 
@@ -631,11 +631,11 @@
           <div class="card-tag">⚠️ Climate Chaos</div>
           <div class="card-title">The "False Start" Trap</div>
           <div class="card-desc">
-            Early isolated downpours trick farmers into premature sowing. A subsequent 14-day dry spell incinerates seedlings, wiping out annual investments and seed reserves.
+            Early isolated downpours trick farmers into premature sowing. A dry spell that follows can kill the seedlings and cost the farmer the seed.
           </div>
           <div class="card-metric">
-            <span class="metric-value">100%</span>
-            <span class="metric-label">Initial Seed Loss</span>
+            <span class="metric-value">Sowing Date</span>
+            <span class="metric-label">The Decision at Risk</span>
           </div>
         </div>
 
@@ -643,34 +643,34 @@
           <div class="card-tag">📉 Soil Exhaustion</div>
           <div class="card-title">Continuous Monoculture</div>
           <div class="card-desc">
-            Repeated cereal monoculture (Maize-Maize) exhausts organic soil nitrogen (ΔN < -200 kg/ha) and stimulates parasitic weeds (<em>Striga hermonthica</em>) across 60% of northern fields.
+            Repeated maize draws down soil nitrogen and favors parasitic weeds such as <em>Striga hermonthica</em>. Our model estimates the deficit over three maize cycles.
           </div>
           <div class="card-metric">
             <span class="metric-value">-295 kg</span>
-            <span class="metric-label">Nitrogen Deficit / Ha</span>
+            <span class="metric-label">N / ha, Model Estimate</span>
           </div>
         </div>
 
         <div class="card danger">
-          <div class="card-tag">🚫 Financial Exclusion</div>
-          <div class="card-title">The Credit Desert</div>
+          <div class="card-tag">🚫 Access to Credit</div>
+          <div class="card-title">Hard-to-Assess Risk</div>
           <div class="card-desc">
-            Because rainfall variability creates severe default risks, regional banks and microfinance institutions reject over 70% of agricultural credit applications.
+            Rainfall variability makes harvests, and so repayments, hard to predict for lenders and for farmers themselves.
           </div>
           <div class="card-metric">
-            <span class="metric-value">> 70%</span>
-            <span class="metric-label">Credit Rejection Rate</span>
+            <span class="metric-value">Uncertainty</span>
+            <span class="metric-label">The Barrier to Lending</span>
           </div>
         </div>
       </div>
 
       <div class="callout-pill" style="border-color: rgba(231,76,60,0.4); background: rgba(231,76,60,0.08);">
         <span class="badge-icon">🛑</span>
-        <span><strong>The Root Cause :</strong> Traditional weather apps only look at clouds in the sky. They fail to measure root-zone water in the soil where seeds live.</span>
+        <span><strong>The Root Cause :</strong> A rain forecast alone does not tell a farmer which crop sequence to choose. We let them compare the options.</span>
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        In West Africa, planting three days too early because of an isolated cloud burst can destroy a family for an entire year. Without crop rotation, soils collapse and banks refuse credit.
+        Planting too early after an isolated cloudburst can cost a family its seed. Repeating maize wears out the soil. The minus 295 figure is our model's estimate, not a field measurement.
       </div>
     </section>
 
@@ -688,61 +688,61 @@
       </div>
 
       <div class="title-area">
-        <div class="slide-category">Multi-Sensor Space Intelligence</div>
-        <h2 class="slide-title">Resolving the Mismatch : <span>36 km to 30 m</span></h2>
+        <div class="slide-category">Data Sources, Stated Plainly</div>
+        <h2 class="slide-title">What Is Live, <span>What Comes Next</span></h2>
         <p class="slide-subtitle">
-          Fusing NASA microwave radiometry, thermal infrared, and digital elevation into field-scale root-zone intelligence.
+          Satellite rainfall, plus soil water from models, including NASA SMAP L4, which assimilates satellite data. Field measurements are the next step.
         </p>
       </div>
 
       <div class="grid-2">
         <div class="card">
-          <div class="card-tag">🛰️ Real-Time NASA Datasets</div>
-          <div class="card-title">Spaceborne Sensor Pipeline</div>
+          <div class="card-tag">🛰️ Working Today</div>
+          <div class="card-title">Data in the Prototype</div>
           <div class="card-desc" style="display: flex; flex-direction: column; gap: 0.7rem; margin-top: 0.5rem;">
             <div>
-              <strong style="color: var(--gold);">• NASA POWER API (LaRC) :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> 30-day precipitation series (PRECTOTCORR), 2m temperatures (T2M), and consecutive dry spell detection (>8 days).</span>
+              <strong style="color: var(--gold);">• NASA IMERG and POWER :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> 20 years of daily satellite rainfall, replayed for every simulated season. Plus the last 30 days, for sowing advice and dry spells (8+ days).</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• NASA SMAP (SPL3SMP_E) :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> L-band microwave radiometer measuring 0–5 cm surface soil moisture through vegetation at 9–36 km.</span>
+              <strong style="color: var(--gold);">• Open-Meteo :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Surface temperature from a weather model; its soil moisture is only a fallback.</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• NASA ECOSTRESS (ECO_L2T_LSTE) :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> High-resolution (70m) thermal infrared Land Surface Temperature aboard the International Space Station.</span>
+              <strong style="color: var(--gold);">• NASA SMAP L4 :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Soil water at the surface (0–5 cm, for sowing advice) and in the root zone (0–100 cm, starting water of each simulation), 9 km grid. ECOSTRESS is not used yet.</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• NASA SRTM :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> 30-meter Digital Elevation Model for local terrain slope and topographic wetness accumulation.</span>
+              <strong style="color: var(--gold);">• Field context :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Vegetation from NASA MODIS, slope from NASA SRTM and soil water capacity from SoilGrids, for each canton. Open-Meteo rain forecasts flag false starts.</span>
             </div>
           </div>
         </div>
 
         <div class="card highlight">
-          <div class="card-tag">🔬 Biophysical Downscaling Algorithm</div>
-          <div class="card-title">Physical Fusion Formulation</div>
+          <div class="card-tag">🔬 Experimental</div>
+          <div class="card-title">Soil Moisture Adjustment</div>
           <div class="card-desc">
             <p style="margin-bottom: 0.8rem;">
-              We downscale coarse microwave soil moisture by correlating evapotranspirative cooling and topographic gravity accumulation:
+              The code adjusts the soil moisture input for dryness and terrain. The goal is to feed it SMAP and ECOSTRESS measurements:
             </p>
             <div style="background: rgba(0,0,0,0.3); padding: 0.8rem; border-radius: 8px; font-family: var(--font-tech); font-size: 0.85rem; border: 1px solid rgba(231,197,106,0.2); margin-bottom: 0.8rem;">
-              SM_30m = SM_coarse × [ 1.0 - α(TVDI - TVDI_ref) + β(TWI / TWI_ref) ]
+              SM_adj = SM_input × [ 1 - α(TVDI - TVDI_ref) + β(TWI - TWI_ref) / TWI_ref ]
             </div>
             <p style="font-size: 0.85rem; color: var(--cream-muted);">
-              <strong>• TVDI (Thermal Dryness) :</strong> Distinguishes hydrated vegetation from moisture-stressed crops.<br/>
-              <strong>• TWI (Topographic Wetness) :</strong> Identifies water retention pockets along field slopes.
+              <strong>• TVDI (Thermal Dryness) :</strong> Surface temperature relative to vegetation cover.<br/>
+              <strong>• TWI (Topographic Wetness) :</strong> Estimates where slope lets water collect.
             </p>
           </div>
           <div class="card-metric">
-            <span class="metric-value">30 Meters</span>
-            <span class="metric-label">Field-Scale Resolution</span>
+            <span class="metric-value">To Validate</span>
+            <span class="metric-label">Against Field Measurements</span>
           </div>
         </div>
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        Satellites like SMAP provide invaluable microwave moisture, but at 36 km. Terra-Orbit couples SMAP with ECOSTRESS thermal data and SRTM topography to deliver 30-meter parcel intelligence.
+        Today NASA IMERG satellite rainfall drives every rotation result: we replay 20 years of daily rain. Soil values come from the Open-Meteo model. NASA SMAP L4 gives the soil water in the first metre on a 9 km grid; ECOSTRESS is not used yet. The soil adjustment is experimental and no resolution has been validated.
       </div>
     </section>
 
@@ -763,7 +763,7 @@
         <div class="slide-category">Agronomic Optimization</div>
         <h2 class="slide-title">Active "What-If" <span>Simulation Engine</span></h2>
         <p class="slide-subtitle">
-          Moving beyond passive alerts: evaluating 3-season crop successions using FAO biophysical yield equations.
+          Comparing 3-season crop sequences with FAO-33 and explicit assumptions that are not yet calibrated.
         </p>
       </div>
 
@@ -772,7 +772,7 @@
           <div class="card-tag">💧 40% Weight</div>
           <div class="card-title">Water Security</div>
           <div class="card-desc">
-            Stewart FAO-33 water-yield response (Ky × deficit). Penalizes yield dynamically when NASA POWER detects flowering-stage dry spells.
+            Stewart FAO-33 water-yield response (Ky × deficit). Daily FAO-56 water balance replayed over 20 years of NASA IMERG rainfall.
           </div>
           <div class="card-metric">
             <span class="metric-value">FAO-33</span>
@@ -784,11 +784,11 @@
           <div class="card-tag">🌱 25% Weight</div>
           <div class="card-title">Nitrogen Balance</div>
           <div class="card-desc">
-            Nodulated legumes (Bio-Soybean, Cowpea) fix +35 to +40 kg N/ha via rhizobia, mineralizing soil nitrogen for following cereals.
+            Legumes (soybean, cowpea) add nitrogen. The model credits the following crop with an assumed 35 kg N/ha.
           </div>
           <div class="card-metric">
             <span class="metric-value">+35 kg N</span>
-            <span class="metric-label">Legume Carryover</span>
+            <span class="metric-label">Assumed Legume Credit</span>
           </div>
         </div>
 
@@ -796,7 +796,7 @@
           <div class="card-tag">🛡️ 15% Weight</div>
           <div class="card-title">Erosion Shield</div>
           <div class="card-desc">
-            Dense legume ground cover cushions against heavy tropical storm kinetic energy. Slope penalties mitigate topsoil stripping.
+            Legume ground cover raises the score; steeper slopes lower it.
           </div>
           <div class="card-metric">
             <span class="metric-value">-2.5 pts</span>
@@ -808,11 +808,11 @@
           <div class="card-tag">🔄 20% Weight</div>
           <div class="card-title">Crop Diversity</div>
           <div class="card-desc">
-            Multi-season rotation triggers suicidal germination in parasitic <em>Striga</em> seeds, sanitizing fields without pesticides.
+            Rewards sequences with different crops, which help break pest and weed cycles.
           </div>
           <div class="card-metric">
             <span class="metric-value">100 / 100</span>
-            <span class="metric-label">Diversity Bonus</span>
+            <span class="metric-label">With 3 Different Crops</span>
           </div>
         </div>
       </div>
@@ -823,7 +823,7 @@
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        Instead of telling farmers it will be dry, Terra-Orbit models multi-season rotations. Incorporating nodulated legumes restores soil nitrogen and protects against drought.
+        Instead of only reporting dry weather, Terra-Orbit compares multi-season rotations. The weights and coefficients are explicit assumptions, and calibrating them with field data is our next step.
       </div>
     </section>
 
@@ -842,9 +842,9 @@
 
       <div class="title-area">
         <div class="slide-category">Live Platform Capabilities</div>
-        <h2 class="slide-title">Actionable Rotations Across <span>392 Cantons</span></h2>
+        <h2 class="slide-title">Comparing Rotations Across <span>392 Cantons</span></h2>
         <p class="slide-subtitle">
-          Comparing strategic rotation scenarios with live dynamic commodity pricing across Togo's pilot territories.
+          Model results for Dapaong (Savanes), off season: NASA IMERG rainfall 2006–2025, WFP retail prices, totals over three seasons.
         </p>
       </div>
 
@@ -853,46 +853,46 @@
           <div class="card-tag">❌ Degrading Monoculture</div>
           <div class="card-title">Maize ➔ Maize ➔ Maize</div>
           <div class="card-desc">
-            Continuous cereal extraction. Extreme nitrogen deficit (-295 kg N), high hydric vulnerability, and rampant Striga weed proliferation.
+            Estimated nitrogen balance of -295 kg/ha, with the highest water stress of the three.
           </div>
           <div class="card-metric">
-            <span class="metric-value" style="color: var(--accent-danger);">34 / 100</span>
-            <span class="metric-label">Critical Risk</span>
+            <span class="metric-value" style="color: var(--accent-danger);">40.9 / 100</span>
+            <span class="metric-label">738,048 FCFA/ha</span>
           </div>
         </div>
 
         <div class="card highlight">
-          <div class="card-tag">⭐ Recommended Rotation</div>
+          <div class="card-tag">⭐ Soybean Rotation</div>
           <div class="card-title">Maize ➔ Bio-Soybean ➔ Sorghum</div>
           <div class="card-desc">
-            Balanced agro-ecological synergy. Legume restores soil nitrogen (-65 kg net vs -295 kg), boosts following cereal yield by +15%, and cuts input costs.
+            Estimated nitrogen balance of -65 kg/ha instead of -295, assuming a +15% yield bonus for the cereal after soybean.
           </div>
           <div class="card-metric">
-            <span class="metric-value" style="color: var(--green-glow);">78 / 100</span>
-            <span class="metric-label">+28% Net Revenue</span>
+            <span class="metric-value" style="color: var(--green-glow);">74.3 / 100</span>
+            <span class="metric-label">+60% Gross Revenue</span>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-tag">🛡️ Climate Buffer</div>
-          <div class="card-title">Sorghum ➔ Cowpea ➔ Cassava</div>
+          <div class="card-tag">🛡️ Short-Cycle Option</div>
+          <div class="card-title">Maize ➔ Cowpea ➔ Sorghum</div>
           <div class="card-desc">
-            Maximum drought resistance. Deep-foraging root systems tap deep residual moisture, ensuring total food security during dry years.
+            Cowpea matures in 75 days, which shortens exposure to dry spells. Estimated nitrogen balance of -55 kg/ha.
           </div>
           <div class="card-metric">
-            <span class="metric-value" style="color: var(--gold-bright);">86 / 100</span>
-            <span class="metric-label">Drought Shield</span>
+            <span class="metric-value" style="color: var(--gold-bright);">75.4 / 100</span>
+            <span class="metric-label">+65% Gross Revenue</span>
           </div>
         </div>
       </div>
 
       <div class="callout-pill">
         <span class="badge-icon">💡</span>
-        <span><strong>Dynamic Market Pricing Engine :</strong> Farmers and cooperatives adjust local commodity prices per kg (ANSAT benchmarks + local grain trade). Revenue and Water Use Efficiency (WUE in FCFA/mm) update instantly in real time.</span>
+        <span><strong>Editable Prices :</strong> Users enter their local price per kg and revenue updates at once. Gains are versus continuous maize, before costs, and not validated in the field.</span>
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        Here are the three live scenarios from our simulator. Farmers and extension officers can compare continuous maize against a resilient maize-soybean rotation, seeing immediate revenue and soil gains.
+        Here are three scenarios from our simulator, for Dapaong, outside the rainy season, with default settings. Live results will differ with the canton and the season. Prices are WFP retail medians, so farmers often earn less. IMERG shows about the right number of dry days, though not always the right days. The model favors rotating with a legume; field trials must confirm by how much.
       </div>
     </section>
 
@@ -906,67 +906,67 @@
           <div class="brand-logo">🌍</div>
           <span class="brand-title">TERRA-ORBIT</span>
         </div>
-        <div class="slide-badge">05 • Capital & Delivery</div>
+        <div class="slide-badge">05 • Credit & Delivery</div>
       </div>
 
       <div class="title-area">
-        <div class="slide-category">Inclusive Implementation</div>
-        <h2 class="slide-title">De-Risking Capital & <span>Zero Smartphone Barrier</span></h2>
+        <div class="slide-category">Demonstrations, Not Live Services</div>
+        <h2 class="slide-title">Credit Scenarios & <span>2G Message Previews</span></h2>
         <p class="slide-subtitle">
-          Converting biophysical resilience into bank collateral while delivering alerts via 2G voice in local African languages.
+          Two mock-ups to discuss with lenders, telecom operators and farmers.
         </p>
       </div>
 
       <div class="grid-2">
         <div class="card highlight">
-          <div class="card-tag">🏦 B2B2C FinTech Architecture</div>
-          <div class="card-title">Institutional Climate Credit Score</div>
+          <div class="card-tag">🏦 Simulation Only</div>
+          <div class="card-title">Credit & Insurance Scenarios</div>
           <div class="card-desc" style="display: flex; flex-direction: column; gap: 0.7rem; margin-top: 0.5rem;">
             <div>
-              <strong style="color: var(--gold);">• De-Risking Bank Loans :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Certified crop rotation plans drop projected default rates from 22.5% to 3.5%, unlocking lower interest rates (9.5%).</span>
+              <strong style="color: var(--gold);">• Loan scenario :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Shows how a rotation score could inform a loan decision, using hypothetical rates and thresholds.</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• MIFA Risk-Sharing Guarantee :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> High resilience scores unlock 75% state credit guarantees through the Togolese agricultural financing mechanism.</span>
+              <strong style="color: var(--gold);">• Lenders :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> The scores have not been validated by any lender. MIFA and microfinance institutions are the intended audience.</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• Parametric Micro-Insurance :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Automated mobile money payouts (T-Money, Moov Flooz) triggered when NASA POWER detects critical dry spell breach.</span>
+              <strong style="color: var(--gold);">• Insurance scenario :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Illustrates a drought trigger with values set by hand. No contract exists and no money moves.</span>
             </div>
           </div>
           <div class="card-metric">
-            <span class="metric-value">22.5% ➔ 3.5%</span>
-            <span class="metric-label">Projected Default Rate</span>
+            <span class="metric-value">Hypothetical</span>
+            <span class="metric-label">No Bank Calibration</span>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-tag">📲 Last-Mile Rural Equity</div>
-          <div class="card-title">Indigenous Voice Synthesis (2G)</div>
+          <div class="card-tag">📲 Preview Only</div>
+          <div class="card-title">SMS & USSD Mock-up</div>
           <div class="card-desc" style="display: flex; flex-direction: column; gap: 0.7rem; margin-top: 0.5rem;">
             <div>
-              <strong style="color: var(--gold);">• Zero Digital Divide :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> 0 smartphone or 4G connection required. Operational over simple 2G feature phones (Nokia/basic).</span>
+              <strong style="color: var(--gold);">• Goal :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Reach farmers on basic 2G phones. Today the messages appear only on screen.</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• 3 Supported Languages :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Voice advisories broadcast in <strong>French</strong>, <strong>Éwé</strong> (Southern Togo), and <strong>Kabyè</strong> (Northern Togo).</span>
+              <strong style="color: var(--gold);">• Languages :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Previews are in <strong>French</strong>. <strong>Éwé</strong> and <strong>Kabyè</strong> need validation by speakers before use.</span>
             </div>
             <div>
-              <strong style="color: var(--gold);">• Farmer Dignity :</strong>
-              <span style="font-size: 0.85rem; color: var(--cream-muted);"> Overcomes rural illiteracy by transforming complex NASA tensor data into audible field wisdom.</span>
+              <strong style="color: var(--gold);">• Voice :</strong>
+              <span style="font-size: 0.85rem; color: var(--cream-muted);"> The browser can read the French preview aloud, a first step for people who do not read.</span>
             </div>
           </div>
           <div class="card-metric">
-            <span class="metric-value">0 Smartphone</span>
-            <span class="metric-label">Universal 2G Access</span>
+            <span class="metric-value">Mock-up</span>
+            <span class="metric-label">No Message Sent Yet</span>
           </div>
         </div>
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        By certifying crop rotation plans, Terra-Orbit creates an institutional Climate Credit Score that unlocks bank loans. And through 2G SMS and local languages, no farmer is left behind.
+        These two modules are demonstrations. They show how rotation results could reach lenders and farmers with basic phones. No loan, payment or message is real today.
       </div>
     </section>
 
@@ -983,40 +983,40 @@
         <div class="slide-badge">06 • Conclusion & Impact</div>
       </div>
 
-      <div class="hero-badge">🚀 Scalable African Impact</div>
+      <div class="hero-badge">🚀 From Prototype to Field Trial</div>
 
       <h2 class="hero-title" style="font-size: 3.6rem;">Space Science Has Value Only When It <span>Feeds the Earth</span></h2>
 
       <p class="hero-tagline" style="font-size: 1.25rem; max-width: 850px; margin-bottom: 2rem;">
-        Terra-Orbit reconciles NASA Earth observations with the food sovereignty and economic dignity of African smallholders.
+        A working prototype that brings NASA weather data into crop rotation choices. Next, we test it in the field.
       </p>
 
       <div class="grid-4" style="max-width: 1000px; margin: 0 auto 2rem; width: 100%;">
         <div class="card" style="padding: 1.2rem; text-align: center; border-color: var(--gold);">
           <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--gold); font-weight: 800;">392 Cantons</div>
-          <div style="font-size: 0.8rem; color: var(--cream-muted);">Togolese Territory Covered</div>
+          <div style="font-size: 0.8rem; color: var(--cream-muted);">Selectable in the App</div>
         </div>
         <div class="card" style="padding: 1.2rem; text-align: center; border-color: var(--green-glow);">
-          <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--green-glow); font-weight: 800;">500,000+</div>
-          <div style="font-size: 0.8rem; color: var(--cream-muted);">Smallholders Addressable</div>
+          <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--green-glow); font-weight: 800;">30 Days</div>
+          <div style="font-size: 0.8rem; color: var(--cream-muted);">Of NASA POWER Data</div>
         </div>
         <div class="card" style="padding: 1.2rem; text-align: center; border-color: var(--gold-bright);">
-          <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--gold-bright); font-weight: 800;">33,000 F/ha</div>
-          <div style="font-size: 0.8rem; color: var(--cream-muted);">Fertilizer Cost Saved</div>
+          <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--gold-bright); font-weight: 800;">7 Crops</div>
+          <div style="font-size: 0.8rem; color: var(--cream-muted);">To Combine in Rotations</div>
         </div>
         <div class="card" style="padding: 1.2rem; text-align: center; border-color: var(--accent-terra);">
-          <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--accent-terra); font-weight: 800;">3 Languages</div>
-          <div style="font-size: 0.8rem; color: var(--cream-muted);">French • Éwé • Kabyè</div>
+          <div style="font-family: var(--font-tech); font-size: 2rem; color: var(--accent-terra); font-weight: 800;">3 Seasons</div>
+          <div style="font-size: 0.8rem; color: var(--cream-muted);">Simulated per Plan</div>
         </div>
       </div>
 
       <div style="border-top: 1px solid rgba(231,197,106,0.25); padding-top: 1rem; width: 100%; max-width: 800px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
         <span style="font-family: var(--font-tech); font-size: 0.85rem; color: var(--gold);">TERRA-ORBIT TOGO • NASA SPACE APPS 2026</span>
-        <span style="font-size: 0.85rem; color: var(--cream-muted);">Next Steps: ITRA/ICAT Ground Calibration & Sahelian Expansion</span>
+        <span style="font-size: 0.85rem; color: var(--cream-muted);">Next: field calibration, then ECOSTRESS data</span>
       </div>
 
       <div class="speaker-notes-content" style="display:none;">
-        Terra-Orbit proves that NASA Earth observation data can transform subsistence agriculture into a resilient, profitable, and bankable enterprise. Thank you.
+        Terra-Orbit shows how NASA weather data can support crop rotation choices. What we need now is field data and agronomists to calibrate it. Thank you.
       </div>
     </section>
 
